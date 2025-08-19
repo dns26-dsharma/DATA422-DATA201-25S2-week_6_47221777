@@ -4,7 +4,6 @@ library(xml2)
 library(tidyselect)
 library(purrr)
 library(readr)
-library(openxlsx)
 
 # lab demonstration
 link <- "http://books.toscrape.com/"
